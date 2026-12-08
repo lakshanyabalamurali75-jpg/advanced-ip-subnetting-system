@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced IP Address and Subnetting System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Advanced IP Address and Subnetting System</h1>
+    <p>Computer Networking Utility</p>
+</header>
+
+<main>
+
+    <section class="dashboard">
+        <h2>Networking Tools</h2>
+
+        <div class="tool-container">
+
+            <button class="tool-card" data-tool="ipv4">
+                <span>🌐</span>
+                <h3>IPv4 Calculator</h3>
+                <p>Calculate network details of an IP address.</p>
+            </button>
+
+            <button class="tool-card" data-tool="subnet">
+                <span>🔗</span>
+                <h3>Subnetting Calculator</h3>
+                <p>Divide a network into smaller subnets.</p>
+            </button>
+
+            <button class="tool-card" data-tool="vlsm">
+                <span>📊</span>
+                <h3>VLSM Calculator</h3>
+                <p>Allocate IP addresses based on host requirements.</p>
+            </button>
+
+            <button class="tool-card" data-tool="binary">
+                <span>💻</span>
+                <h3>Binary Converter</h3>
+                <p>Convert IPv4 addresses into binary format.</p>
+            </button>
+
+            <button class="tool-card" data-tool="class">
+                <span>📡</span>
+                <h3>IP Class Identifier</h3>
+                <p>Identify the class and type of an IP address.</p>
+            </button>
+
+            <button class="tool-card" data-tool="visual">
+                <span>🖧</span>
+                <h3>Network Visualizer</h3>
+                <p>View network address and host information.</p>
+            </button>
+
+        </div>
+    </section>
+
+    <section class="tool-panel active" id="ipv4">
+        <button class="back-button">← Dashboard</button>
+        <h2>IPv4 Calculator</h2>
+
+        <label>Enter IP Address</label>
+        <input id="ip" placeholder="192.168.1.10">
+
+        <label>Enter Subnet Prefix</label>
+        <input id="prefix" type="number" placeholder="24">
+
+        <button class="action-button" id="calculateIPv4">
+            Calculate
+        </button>
+
+        <div class="result" id="ipv4Result">
+            Results will appear here.
+        </div>
+    </section>
+
+    <section class="tool-panel" id="subnet">
+        <button class="back-button">← Dashboard</button>
+        <h2>Subnetting Calculator</h2>
+
+        <label>Network IP Address</label>
+        <input id="subnetIP" placeholder="192.168.1.0">
+
+        <label>Original Prefix</label>
+        <input id="subnetPrefix" type="number" placeholder="24">
+
+        <label>Number of Subnets</label>
+        <input id="subnetCount" type="number" placeholder="4">
+
+        <button class="action-button" id="calculateSubnet">
+            Calculate Subnets
+        </button>
+
+        <div class="result" id="subnetResult">
+            Subnet details will appear here.
+        </div>
+    </section>
+
+    <section class="tool-panel" id="vlsm">
+        <button class="back-button">← Dashboard</button>
+        <h2>VLSM Calculator</h2>
+
+        <label>Network Address</label>
+        <input id="vlsmIP" placeholder="192.168.1.0">
+
+        <label>Network Prefix</label>
+        <input id="vlsmPrefix" type="number" placeholder="24">
+
+        <label>Required Hosts</label>
+        <textarea id="vlsmHosts" placeholder="Example: 100, 50, 20, 10"></textarea>
+
+        <button class="action-button" id="calculateVLSM">
+            Calculate VLSM
+        </button>
+
+        <div class="result" id="vlsmResult">
+            VLSM results will appear here.
+        </div>
+    </section>
+
+    <section class="tool-panel" id="binary">
+        <button class="back-button">← Dashboard</button>
+        <h2>Binary Converter</h2>
+
+        <label>Enter IPv4 Address</label>
+        <input id="binaryIP" placeholder="192.168.1.10">
+
+        <button class="action-button" id="convertBinary">
+            Convert to Binary
+        </button>
+
+        <div class="result" id="binaryResult">
+            Binary output will appear here.
+        </div>
+    </section>
+
+    <section class="tool-panel" id="class">
+        <button class="back-button">← Dashboard</button>
+        <h2>IP Class Identifier</h2>
+
+        <label>Enter IPv4 Address</label>
+        <input id="classIP" placeholder="192.168.1.10">
+
+        <button class="action-button" id="identifyClass">
+            Identify Class
+        </button>
+
+        <div class="result" id="classResult">
+            IP class details will appear here.
+        </div>
+    </section>
+
+    <section class="tool-panel" id="visual">
+        <button class="back-button">← Dashboard</button>
+        <h2>Network Visualizer</h2>
+
+        <label>Enter Network IP Address</label>
+        <input id="visualIP" placeholder="192.168.1.0">
+
+        <label>Enter Prefix</label>
+        <input id="visualPrefix" type="number" placeholder="24">
+
+        <button class="action-button" id="visualizeNetwork">
+            Visualize Network
+        </button>
+
+        <div class="result" id="visualResult">
+            Network diagram will appear here.
+        </div>
+    </section>
+
+    <section class="history">
+        <h2>Calculation History</h2>
+        <div id="historyList">
+            No calculations yet.
+        </div>
+        <button class="clear-button" id="clearHistory">
+            Clear History
+        </button>
+    </section>
+
+</main>
+
+<footer>
+    <p>Advanced IP Address and Subnetting System | 2026</p>
+    <p>Computer Networking Project</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
